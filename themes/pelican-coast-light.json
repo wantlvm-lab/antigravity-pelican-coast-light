@@ -1,0 +1,57 @@
+{
+  "id": "pelican-coast-light",
+  "label": "Pelican Coastal Ride Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#1E293B",
+    "primary": "#0F766E",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0369A1",
+    "sidebar": "#F8FAFC",
+    "card": "#FFFFFF",
+    "homeGlow": "#0D94881A",
+    "border": "#1E293B1E",
+    "cardBorder": "#0F172A24",
+    "link": "#0284C7",
+    "success": "#047857",
+    "warning": "#B45309",
+    "error": "#DC2626",
+    "sidebarStrong": "#F1F5F9",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#0F172A36",
+    "cardBorderStrong": "#0F172A40"
+  },
+  "syntax": {
+    "comment": "#64748B",
+    "punctuation": "#475569",
+    "property": "#0369A1",
+    "deleted": "#DC2626",
+    "inserted": "#059669",
+    "tag": "#E11D48",
+    "constant": "#DB2777",
+    "number": "#EA580C",
+    "string": "#0F766E",
+    "attrName": "#0369A1",
+    "builtin": "#0F766E",
+    "operator": "#475569",
+    "variable": "#1E293B",
+    "attrValue": "#0D9488",
+    "keyword": "#0369A1",
+    "function": "#2563EB",
+    "className": "#0284C7",
+    "regex": "#DB2777"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-pelican-coast.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-pelican-coast.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

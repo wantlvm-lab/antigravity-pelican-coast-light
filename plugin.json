@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "antigravity-pelican-coast-light",
+  "displayName": "Pelican Coastal Ride (Light)",
+  "version": "1.0.0",
+  "description": "Full-screen pastel watercolor coastal Light Mode theme with an animated pelican pedaling a vintage mint-blue bicycle smoothly from the far right edge to the far left edge across the beach promenade.",
+  "suggestedPrompts": [
+    "/theme Create a Light Mode theme named 'Pelican Coastal Ride Light' using pure white #FFFFFF background, sea-mint accent #0D9488, assets/home-pelican-coast.svg as the Home wallpaper, and assets/chat-pelican-coast.svg as the Chat wallpaper."
+  ]
+}
