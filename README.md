@@ -1,10 +1,10 @@
 # Pelican Coastal Ride Light — Antigravity Theme Plugin
 
-A pastel Japanese watercolor coastal **Light Mode** theme for **Google Antigravity**, featuring a matching seaside bike lane promenade with an animated 12-frame pelican riding directly along the top edge of both the **New Conversation (Home)** and **Chat** input boxes.
+A pastel Japanese watercolor **Light Mode** theme for **Google Antigravity**, featuring:
+- **Home (New Conversation)**: a cherry-blossom cobblestone riverbank with wooden railing, teal river, drifting pink petals, and an animated 12-frame pelican riding directly along the top edge of the greeting pill (`422.0 KiB`).
+- **Chat**: a seaside bike lane promenade with wooden boardwalk, stone seawall, turquoise ocean waves, and the animated 12-frame pelican cycling directly tangent to the top edge of the Chat composer (`390.3 KiB`).
 
-- Size-compliant SVG wallpapers (`home`: `396.9 KiB`, `chat`: `390.3 KiB` — both 12-frame animated WebP-in-SVG under Antigravity's `512 KiB` SVG limit).
-- WCAG AAA/AA+ verified contrast ratios (`foreground / background` `17.85:1`, `primaryForeground / primary` `7.62:1`, `comment` `7.58:1`).
-- Honors `prefers-reduced-motion: reduce`.
+Both SVG wallpapers are well under Antigravity's `512 KiB` limit, pass WCAG AAA/AA+ contrast checks (`foreground / background` `17.85:1`, `primaryForeground / primary` `7.62:1`, `comment` `7.58:1`), and honor `prefers-reduced-motion: reduce`.
 
 ## Install
 
