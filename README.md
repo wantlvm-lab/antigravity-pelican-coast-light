@@ -3,7 +3,7 @@
 A pastel Japanese watercolor coastal **Light Mode** theme for **Google Antigravity**, featuring an animated pelican cycling across the sunlit beach above the Home prompt box and along a seaside bike lane right above the Chat composer.
 
 - Size-compliant SVG wallpapers (`home`: `367.5 KiB`, 8-frame; `chat`: `390.2 KiB`, 12-frame with seaside bike lane & boardwalk — both under Antigravity's `512 KiB` SVG limit).
-- WCAG AA verified contrast ratios (`foreground / background` `14.63:1`, `primaryForeground / primary` `5.47:1`, `comment` `4.76:1`).
+- WCAG AA verified contrast ratios (`foreground / background` `17.85:1`, `primaryForeground / primary` `7.64:1`, `comment` `7.58:1`).
 - Honors `prefers-reduced-motion: reduce`.
 
 ## Install
